@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 360" role="img" aria-label="heart egg">
+  <defs>
+    <clipPath id="eggClip">
+      <path d="M130 8C55 8 18 92 18 201c0 93 48 151 112 151s112-58 112-151C242 92 205 8 130 8Z"/>
+    </clipPath>
+    <linearGradient id="eggShade" x1="64" y1="20" x2="208" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff516f"/>
+      <stop offset="0.52" stop-color="#d71939"/>
+      <stop offset="1" stop-color="#8d1027"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#7c1230" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <path fill="url(#eggShade)" filter="url(#softShadow)" d="M130 8C55 8 18 92 18 201c0 93 48 151 112 151s112-58 112-151C242 92 205 8 130 8Z"/>
+  <g clip-path="url(#eggClip)">
+    <g opacity="0.35" stroke="#ffd8e2" stroke-width="2">
+      <path d="M-18 42 230 390"/>
+      <path d="M12 18 260 366"/>
+      <path d="M42 -6 290 342"/>
+      <path d="M72 -30 320 318"/>
+      <path d="M278 44 30 392"/>
+      <path d="M248 18 0 366"/>
+      <path d="M218 -6 -30 342"/>
+      <path d="M188 -30 -60 318"/>
+    </g>
+    <g opacity="0.22" stroke="#4a0613" stroke-width="3">
+      <path d="M-20 76 236 436"/>
+      <path d="M28 28 284 388"/>
+      <path d="M76 -20 332 340"/>
+      <path d="M280 78 24 438"/>
+      <path d="M232 30 -24 390"/>
+      <path d="M184 -18 -72 342"/>
+    </g>
+    <rect x="0" y="128" width="260" height="88" fill="#15100f"/>
+    <g fill="#15100f">
+      <path d="M0 128h260v-18l-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18Z"/>
+      <path d="M0 216h260v18l-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18-12-18-12 18Z"/>
+    </g>
+    <path fill="#ff91a8" d="M78 150c-15-23-49-8-45 21 3 23 45 52 45 52s42-29 45-52c4-29-30-44-45-21Z"/>
+    <path fill="#ff91a8" d="M182 150c-15-23-49-8-45 21 3 23 45 52 45 52s42-29 45-52c4-29-30-44-45-21Z"/>
+  </g>
+  <path fill="none" stroke="#4b0f1e" stroke-opacity="0.32" stroke-width="4" d="M130 8C55 8 18 92 18 201c0 93 48 151 112 151s112-58 112-151C242 92 205 8 130 8Z"/>
+</svg>
